@@ -1,0 +1,45 @@
+{
+  "account": "@tick.trades.ai",
+  "mode": "paper trading / simulation only",
+  "goal_usd": 10000,
+  "days_total": 30,
+  "risk_per_trade_usd": 50,
+  "cumulative_pnl_usd": -645,
+  "needed_usd": 10645,
+  "days_left": 29,
+  "strategies": [
+    {
+      "id": 1,
+      "name": "15-min opening-range breakout",
+      "status": "testing",
+      "days_run": 1,
+      "trades": 26,
+      "wins": 6,
+      "losses": 20,
+      "total_R": -12.9,
+      "pnl_usd": -645
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "date_posted": "2026-12-05",
+      "session_scored": "2026-12-04",
+      "note": "Market closed Sat Dec 5; Friday Dec 4 replayed on real 5-min bars",
+      "strategy_id": 1,
+      "strategy": "15-min opening-range breakout",
+      "locked_before_open": true,
+      "universe": "68 liquid stocks",
+      "trades": 26,
+      "wins": 6,
+      "losses": 20,
+      "total_R": -12.9,
+      "pnl_usd": -645,
+      "cumulative_usd": -645,
+      "episode_file": "Tick Day 1 of 30 v3.mp4",
+      "posted": true,
+      "post_url": "https://www.instagram.com/reel/DglZBcchul0/",
+      "posted_at_local": "2026-12-05 15:49 MT"
+    }
+  ]
+}
